@@ -1,0 +1,9 @@
+2026-06-01 02:07:38 +0000 - dagster - DEBUG - deputados_job - f009b60c-50f1-44c2-a0f9-6bbcaa8480d5 - 11280 - LOGS_CAPTURED - Started capturing logs in process (pid: 11280).
+2026-06-01 02:07:39 +0000 - dagster - DEBUG - deputados_job - f009b60c-50f1-44c2-a0f9-6bbcaa8480d5 - 11280 - depudata_deputados_raw - STEP_START - Started execution of step "depudata_deputados_raw".
+2026-06-01 02:07:39 +0000 - dagster - INFO - deputados_job - f009b60c-50f1-44c2-a0f9-6bbcaa8480d5 - depudata_deputados_raw - Extracting daputados data
+2026-06-01 02:07:39 +0000 - dagster - DEBUG - deputados_job - f009b60c-50f1-44c2-a0f9-6bbcaa8480d5 - 11280 - depudata_deputados_raw - STEP_OUTPUT - Yielded output "result" of type "DataFrame". (Type check passed).
+2026-06-01 02:07:39 +0000 - dagster - INFO - deputados_job - f009b60c-50f1-44c2-a0f9-6bbcaa8480d5 - depudata_deputados_raw - Iniciando salvamento de DataFrame como Parquet
+2026-06-01 02:07:39 +0000 - dagster - INFO - deputados_job - f009b60c-50f1-44c2-a0f9-6bbcaa8480d5 - depudata_deputados_raw - Salvando dados em: /opt/dagster/data/raw/depudata_deputados_raw.parquet
+2026-06-01 02:07:39 +0000 - dagster - DEBUG - deputados_job - f009b60c-50f1-44c2-a0f9-6bbcaa8480d5 - 11280 - depudata_deputados_raw - ASSET_MATERIALIZATION - Materialized value depudata_deputados_raw.
+2026-06-01 02:07:39 +0000 - dagster - DEBUG - deputados_job - f009b60c-50f1-44c2-a0f9-6bbcaa8480d5 - 11280 - depudata_deputados_raw - HANDLED_OUTPUT - Handled output "result" using IO manager "io_manager"
+2026-06-01 02:07:39 +0000 - dagster - DEBUG - deputados_job - f009b60c-50f1-44c2-a0f9-6bbcaa8480d5 - 11280 - depudata_deputados_raw - STEP_SUCCESS - Finished execution of step "depudata_deputados_raw" in 415ms.

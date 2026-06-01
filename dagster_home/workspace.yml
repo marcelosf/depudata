@@ -2,4 +2,4 @@ load_from:
   - grpc_server:
       host: dagster_code_server
       port: 4001
-      location_name: "iag_data_pipeline"
+      location_name: "depudata_data_pipeline"
